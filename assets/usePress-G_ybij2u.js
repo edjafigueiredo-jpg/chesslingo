@@ -1,0 +1,1 @@
+import{r as n}from"./index-BJLQYNeE.js";const t=400;function u(){const r=n.useRef(null);return r.current??(r.current=performance.now()),n.useCallback(o=>{const e=performance.now();e-(r.current??0)<t||(r.current=e,o())},[])}export{u};
