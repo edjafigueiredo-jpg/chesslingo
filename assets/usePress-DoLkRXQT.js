@@ -1,0 +1,1 @@
+import{r}from"./index-6difdztZ.js";const o=400,c=1e4;function u(){var t;const e=performance.now(),n=((t=window.event)==null?void 0:t.timeStamp)??e;return n<=e&&e-n<c?n:e}function a(){const e=r.useRef(null);return e.current??(e.current=performance.now()),r.useCallback(n=>{const t=u();t-(e.current??0)<o||(e.current=t,n())},[])}export{a as u};
