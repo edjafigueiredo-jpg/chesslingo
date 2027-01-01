@@ -1,0 +1,1 @@
+const c={N:"C",B:"B",R:"T",Q:"D",K:"R"},t=Object.fromEntries(Object.entries(c).map(([e,n])=>[n,e])),l=e=>e.replace(/^[CBTDR]/,n=>t[n]).replace(/=([CBTD])/,(n,r)=>`=${t[r]}`);function o(e,n){return n==="en"?e:e.replace(/^[NBRQK]/,r=>c[r]).replace(/=([NBRQ])/,(r,a)=>`=${c[a]}`)}export{l as e,o as l};
